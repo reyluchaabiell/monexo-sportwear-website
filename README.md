@@ -267,3 +267,77 @@ Final check pada Hari 7: `npm run typecheck` berhasil, `npm run build` berhasil,
 - Invoice otomatis.
 - Reseller atau affiliate flow.
 - Blog SEO untuk growth marketing.
+
+## Lighthouse Result
+
+Mobile audit result:
+
+- Performance: 85
+- Accessibility: 100
+- Best Practices: 100
+- SEO: 100
+
+Desktop audit result:
+
+- Performance: 99
+- Accessibility: 100
+- Best Practices: 100
+- SEO: 100
+
+## Online Access
+https://monexo-sportwear-website.vercel.app
+
+## Case Study Story
+Project: Monexo Sportwear Website
+
+Problem:
+UMKM sportwear butuh website katalog yang mudah digunakan, responsive, dan bisa menerima order via WhatsApp tanpa sistem e-commerce kompleks.
+
+Solution:
+Membangun website katalog mobile-first dengan product catalog, product detail, checkout WhatsApp, testimonials, FAQ, size guide, contact page, dan admin dashboard dummy.
+
+Tech Stack:
+Next.js, TypeScript, Tailwind CSS, WhatsApp URL Generator, Vercel.
+
+Key Features:
+- Responsive mobile-first layout
+- Accessible UI
+- Product catalog
+- Product detail
+- WhatsApp checkout form
+- Testimonials
+- FAQ
+- Size guide
+- Contact with Google Maps
+- Admin dashboard demo
+- SEO metadata
+- Security headers
+
+Result:
+Website portfolio UMKM yang siap dipresentasikan untuk calon client kecil-menengah.
+
+## Pricing
+Paket Basic UMKM - Rp500.000
+- Landing page
+- Katalog produk sederhana
+- Checkout WhatsApp
+- Responsive mobile
+- Contact section
+- Deploy ke Vercel
+
+Paket Standard UMKM - Rp1.000.000 - Rp2.000.000
+- Semua fitur Basic
+- Product detail
+- FAQ
+- Testimoni
+- Google Maps
+- SEO basic
+- Admin dashboard demo/simple
+
+Paket Premium UMKM - Rp5.000.000+
+- Semua fitur Standard
+- Dashboard admin real
+- Database produk
+- Manajemen stok
+- Payment gateway optional
+- Analytics
